@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Donemmynaija AI | Developed by Donemmynaija Software Development</title>
+  <link rel="stylesheet" href="Donemmynaija_styles.css" />
+</head>
+<body>
+  <div id="Donemmynaija_appShell" class="Donemmynaija_appShell">
+    <!-- Header -->
+    <header id="Donemmynaija_header" class="Donemmynaija_header">
+      <div class="Donemmynaija_brandGroup">
+        <div class="Donemmynaija_logoBadge">DN</div>
+        <div class="Donemmynaija_brandText">
+          <h1 class="Donemmynaija_title">Donemmynaija AI</h1>
+          <span class="Donemmynaija_subtitle">Developed by Donemmynaija Software Development</span>
+        </div>
+      </div>
+
+      <div class="Donemmynaija_controlsGroup">
+        <select id="Donemmynaija_personaSelect" class="Donemmynaija_select" aria-label="AI Mode">
+          <option value="general">General Assistant</option>
+          <option value="dev">Web &amp; Software Dev</option>
+          <option value="music">Music Promo &amp; Branding</option>
+        </select>
+        <button id="Donemmynaija_newChatBtn" class="Donemmynaija_btnSecondary" type="button">
+          New Chat
+        </button>
+      </div>
+    </header>
+
+    <!-- Chat Viewport -->
+    <main id="Donemmynaija_chatViewport" class="Donemmynaija_chatViewport">
+      <div id="Donemmynaija_welcomeCard" class="Donemmynaija_welcomeCard">
+        <div class="Donemmynaija_welcomeIcon">⚡</div>
+        <h2 class="Donemmynaija_welcomeHeading">Welcome to Donemmynaija AI</h2>
+        <p class="Donemmynaija_welcomeDesc">
+          Your intelligent creative, software engineering, and digital broadcast assistant—built by Donemmynaija Software Development.
+        </p>
+        <div id="Donemmynaija_starterChips" class="Donemmynaija_starterChips">
+          <button class="Donemmynaija_chip" type="button" data-prompt="Write a responsive HTML & Tailwind hero section for a Lagos tech agency.">
+            Build a responsive hero section
+          </button>
+          <button class="Donemmynaija_chip" type="button" data-prompt="Draft an Afrobeats music promotion rollout plan for Spotify and Audiomack.">
+            Afrobeats streaming promo plan
+          </button>
+          <button class="Donemmynaija_chip" type="button" data-prompt="Write a Python Flask endpoint to handle contact form submissions.">
+            Python Flask API endpoint
+          </button>
+          <button class="Donemmynaija_chip" type="button" data-prompt="Create a client proposal outline for a full-stack business website.">
+            Client web proposal outline
+          </button>
+        </div>
+      </div>
+
+      <div id="Donemmynaija_messageList" class="Donemmynaija_messageList"></div>
+    </main>
+
+    <!-- Input Dock -->
+    <footer id="Donemmynaija_inputDock" class="Donemmynaija_inputDock">
+      <form id="Donemmynaija_promptForm" class="Donemmynaija_promptForm">
+        <textarea
+          id="Donemmynaija_promptInput"
+          class="Donemmynaija_promptInput"
+          rows="1"
+          placeholder="Ask Donemmynaija AI anything..."
+          required
+        ></textarea>
+        <button id="Donemmynaija_sendBtn" class="Donemmynaija_sendBtn" type="submit" aria-label="Send Message">
+          Send
+        </button>
+      </form>
+      <div class="Donemmynaija_footerCredit">
+        Donemmynaija AI &bull; Developed by Donemmynaija Software Development
+      </div>
+    </footer>
+  </div>
+
+  <script src="Donemmynaija_app.js"></script>
+</body>
+</html>
